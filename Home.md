@@ -15,3 +15,5 @@
 
 2. [Парсер данных с веб сайта](https://github.com/Aleksandr225/analytics_edu/tree/main/projects)
 
+3. [Парсер вакансий с Хабр, очистка и визуализация]()
+
