@@ -18,7 +18,7 @@
 
 2. [Парсер вакансий с Хабр, очистка и визуализация](https://github.com/Aleksandr225/analytics_edu/tree/main/projects/parcer_habr)
 
-3. [Сайт на flask с предсказаниями цен на акции](https://github.com/Aleksandr225/INVEST_PREDICTION)
+3. [Сайт на flask с предсказаниями цен на акции, а также бот telegram с возможностью подписываться на рассылки](https://github.com/Aleksandr225/INVEST_PREDICTION)
 
-
+3. [Небольшой сайт-журнал успеваемости студентов со сборкой в докер и отправкой в докер хаб](https://github.com/Aleksandr225/DevOps)
 
