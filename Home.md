@@ -18,7 +18,7 @@
 
 2. [Парсер вакансий с Хабр, очистка и визуализация](https://github.com/Aleksandr225/analytics_edu/tree/main/projects/parcer_habr)
 
-3. [Аналитика зарплат Data scientist](https://github.com/Aleksandr225/analytics_edu/blob/main/projects/Аналитика%20датасета%20о%20зарплатах%20data%20scientists/report.md)
+3. [Сайт на flask с предсказаниями цен на акции](https://github.com/Aleksandr225/INVEST_PREDICTION)
 
 
 
